@@ -1,0 +1,47 @@
+{
+"news": {
+"AAPL": [
+ {"type":"公司事件","title":"市场传闻：Apple 计划明年推出机器人家用设备（HomeView / 高端 HomePad 与 AI 桌面机器人）","src":"Yahoo Finance「Market Chatter」美东 12/8 15:51；FirstSquawk 美东 12/8 15:13（侦察记录）","view":"长期产品线（2027），非 1–5 日催化；交易台不据此加分。"}
+],
+"AMZN": [
+ {"type":"监管","title":"欧盟委员会依据《数字市场法》（DMA）将 Amazon（AWS）与 Microsoft（Azure）列为云服务「守门人」","src":"Reuters 美东 12/8 11:22；marketscreener 11:09","view":"监管类；当日 AMZN 仍上涨 1.6%，价格未体现负面反应。"},
+ {"type":"公司事件","title":"Amazon 当日达生鲜配送扩展至 3,000 个美国城市，股价走高","src":"Yahoo Finance 美东 12/8 15:10","view":"业务扩展，温和正面。"},
+ {"type":"评级","title":"TD Cowen 将 Amazon 列为 2027 年首选大型互联网股","src":"Yahoo Finance 美东 12/8 14:28","view":"券商观点，非公司事件；无价格跳变。"}
+],
+"META": [
+ {"type":"公司事件","title":"Meta 发布 Muse Ember 1.1：更擅长商业任务，token 价格下调约 30%；Muse AI 代理向欧盟开放","src":"Meta AI 美东 12/8 10:58；Yahoo Finance 12/8 12:07；Briefs Finance 12/8 10:50","view":"增量产品新闻；侦察评估未形成独立跳变，META 当日 +1.5%。"},
+ {"type":"评级","title":"Citi 称 Muse 已覆盖 36 个市场，看 META 约 39% 上行空间","src":"TradingView / Citi 美东 12/8 12:30","view":"券商观点，仅参考。"}
+],
+"MSFT": [
+ {"type":"公司事件","title":"微软总裁 Brad Smith 呼吁国会通过两党 AI 安全立法，主张先进 AI 模型上市前强制安全测试","src":"Reuters 美东 12/8 10:45；Yahoo Finance 12/8 17:08","view":"政策表态，非业绩事件；MSFT 当日 +4.0%，但图表仍在 50 日线下方，视为反弹。"},
+ {"type":"监管","title":"欧盟依据 DMA 将 Microsoft（Azure）与 Amazon（AWS）列为云服务「守门人」","src":"Reuters 美东 12/8 11:22","view":"监管类，当日价格未体现负面反应。"},
+ {"type":"评级","title":"Tigress Financial 维持 Buy，目标价 690 → 710 美元","src":"TradingView / marketscreener 美东 12/8 10:51–11:29","view":"券商观点，仅参考。"}
+],
+"QQQ": [],
+"GOOGL": [
+ {"type":"公司事件","title":"Google 发布图像生成/编辑模型 Nano Banana 3","src":"Bloomberg、9to5Google 美东 12/8 12:00","view":"产品新闻；GOOGL 当日 -1.1%，无明显正面反应。"},
+ {"type":"评级","title":"Stifel 首次覆盖 Alphabet，评级 Hold，目标价 300 美元","src":"Yahoo Finance 美东 12/8 14:22；GuruFocus 14:39","view":"中性评级，无跳变。"}
+],
+"AVGO": [
+ {"type":"财报日程","title":"Broadcom 确认将于美东 2026-12-09 盘后公布 2026 财年第四季度及全年业绩与展望，电话会 17:00 ET","src":"Broadcom 官方新闻稿（2026-11-09 发布）","view":"硬禁区：财报前不开仓；且 12/9 同时是 FOMC 日。"},
+ {"type":"评级","title":"Broadcom 目标价被下调至 425 美元（原 545），理由为 AI 融资担忧","src":"Yahoo Finance 美东 12/8 14:12（侦察记录为 GuruFocus 14:29）","view":"负面评级调整；图表在两条均线下方。"}
+],
+"XLK": [],
+"NVDA": [
+ {"type":"监管","title":"美国司法部起诉代表 Megaspeed 行事的人员，指控其将搭载 Nvidia 芯片的服务器转运至中国","src":"Reuters、AP、CNBC、NYT、Bloomberg 美东 12/8 11:05–11:52","view":"出口管制/监管风险延续；NVDA 当日 -0.8%，盘中从早盘低位修复。"},
+ {"type":"公司事件","title":"Nvidia 总法律顾问证词与黄仁勋此前证词不一致，治理问题受关注；10-Q 提交截止美东 12/9","src":"CNBC 美东 12/8 11:26；Yahoo Finance 12/8 12:12；The Motley Fool 12/8 12:21","view":"治理/披露风险；下跌趋势中的负面背景。"},
+ {"type":"监管","title":"参议员 Warren 预期三项芯片出口管制措施纳入年底国防授权法案（NDAA）","src":"Politico 美东 12/8 15:17（侦察记录）","view":"仅为「预期」、未通过；侦察记录为备查，不列信号。"},
+ {"type":"已忽略传闻","title":"X 上流传「PwC 考虑辞任 NVDA 审计师」","src":"X 帖子自标 UNCONFIRMED；Google News 无主流来源（侦察核对 美东 12/8 14:43–15:12）","view":"没有来源的传闻，按标准忽略。"}
+],
+"TSM": [
+ {"type":"营收日程","title":"TSMC 11 月营收定于台北 2026-12-10 13:30 公布（= 美东 12/10 00:30）","src":"TSMC 财务日历（交易日志：幕僚长 上海 12/9 10:55）","view":"当日同时是 CPI 禁区日，不开新仓。"},
+ {"type":"评级","title":"Citi 在亚利桑那新厂里程碑后给予 TSMC 目标价，看约 77% 上行","src":"TheStreet / BigGo Finance 美东 12/8 12:05–14:05","view":"券商观点；图表为下跌趋势，不改变评分。"}
+],
+"SMH": []
+},
+"macro": [
+ {"type":"宏观日程","title":"FOMC 利率决议：美东 2026-12-09 14:00（= 北京 12-10 03:00）","src":"交易日志（多条巡检记录）","view":"硬禁区：公布当天不开新仓。"},
+ {"type":"宏观日程","title":"CPI 公布：美东 2026-12-10 08:30（= 北京 12-10 21:30）","src":"交易日志（多条巡检记录）","view":"硬禁区：公布当天不开新仓。最早可开新仓：美东 2026-12-11。"},
+ {"type":"板块主题","title":"半导体/AI 芯片板块持续走弱：NVDA 20 日 -27%，SMH、TSM 20 日约 -13%；NVDA 治理与出口管制新闻叠加","src":"Yahoo Finance 图表接口日线（截至美东 12/8 收盘）；交易日志幕僚长记录","view":"自选科技股多数在 50/200 日均线下方，半导体最弱。"}
+]
+}
